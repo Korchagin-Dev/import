@@ -1,4 +1,4 @@
-# Калькулятор проекта комплексной импортной поставки
+# Калькулятор проекта импортной поставки
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Build Status](https://img.shields.io/badge/build-passing-brightgreen.svg)]()
